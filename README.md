@@ -111,6 +111,7 @@ Python For Beginners/python-hello-world/submission-0.py
 | [0002-add-two-numbers](https://github.com/kirankarlapati/Leetcode-submissions/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/kirankarlapati/Leetcode-submissions/tree/master/0009-palindrome-number) |
 | [0070-climbing-stairs](https://github.com/kirankarlapati/Leetcode-submissions/tree/master/0070-climbing-stairs) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/kirankarlapati/Leetcode-submissions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/kirankarlapati/Leetcode-submissions/tree/master/0189-rotate-array) |
 | [0509-fibonacci-number](https://github.com/kirankarlapati/Leetcode-submissions/tree/master/0509-fibonacci-number) |
 | [0781-rabbits-in-forest](https://github.com/kirankarlapati/Leetcode-submissions/tree/master/0781-rabbits-in-forest) |
@@ -140,6 +141,7 @@ Python For Beginners/python-hello-world/submission-0.py
 | [0088-merge-sorted-array](https://github.com/kirankarlapati/Leetcode-submissions/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/kirankarlapati/neetcode-submissions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0139-word-break](https://github.com/kirankarlapati/Leetcode-submissions/tree/master/0139-word-break) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/kirankarlapati/Leetcode-submissions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0152-maximum-product-subarray](https://github.com/kirankarlapati/Leetcode-submissions/tree/master/0152-maximum-product-subarray) |
 | [0189-rotate-array](https://github.com/kirankarlapati/Leetcode-submissions/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/kirankarlapati/Leetcode-submissions/tree/master/0198-house-robber) |
@@ -243,6 +245,7 @@ Python For Beginners/python-hello-world/submission-0.py
 | [0032-longest-valid-parentheses](https://github.com/kirankarlapati/Leetcode-submissions/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/kirankarlapati/Leetcode-submissions/tree/master/0042-trapping-rain-water) |
 | [0143-reorder-list](https://github.com/kirankarlapati/Leetcode-submissions/tree/master/0143-reorder-list) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/kirankarlapati/Leetcode-submissions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/kirankarlapati/Leetcode-submissions/tree/master/0155-min-stack) |
 | [0678-valid-parenthesis-string](https://github.com/kirankarlapati/Leetcode-submissions/tree/master/0678-valid-parenthesis-string) |
 | [0682-baseball-game](https://github.com/kirankarlapati/Leetcode-submissions/tree/master/0682-baseball-game) |
