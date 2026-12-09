@@ -155,6 +155,7 @@ Python For Beginners/python-hello-world/submission-0.py
 | [0325-maximum-size-subarray-sum-equals-k](https://github.com/kirankarlapati/Leetcode-submissions/tree/master/0325-maximum-size-subarray-sum-equals-k) |
 | [0416-partition-equal-subset-sum](https://github.com/kirankarlapati/Leetcode-submissions/tree/master/0416-partition-equal-subset-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/kirankarlapati/Leetcode-submissions/tree/master/0560-subarray-sum-equals-k) |
+| [0682-baseball-game](https://github.com/kirankarlapati/Leetcode-submissions/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/kirankarlapati/Leetcode-submissions/tree/master/0735-asteroid-collision) |
 | [0746-min-cost-climbing-stairs](https://github.com/kirankarlapati/Leetcode-submissions/tree/master/0746-min-cost-climbing-stairs) |
 | [0781-rabbits-in-forest](https://github.com/kirankarlapati/Leetcode-submissions/tree/master/0781-rabbits-in-forest) |
@@ -243,6 +244,7 @@ Python For Beginners/python-hello-world/submission-0.py
 | [0042-trapping-rain-water](https://github.com/kirankarlapati/Leetcode-submissions/tree/master/0042-trapping-rain-water) |
 | [0143-reorder-list](https://github.com/kirankarlapati/Leetcode-submissions/tree/master/0143-reorder-list) |
 | [0678-valid-parenthesis-string](https://github.com/kirankarlapati/Leetcode-submissions/tree/master/0678-valid-parenthesis-string) |
+| [0682-baseball-game](https://github.com/kirankarlapati/Leetcode-submissions/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/kirankarlapati/Leetcode-submissions/tree/master/0735-asteroid-collision) |
 | [0856-score-of-parentheses](https://github.com/kirankarlapati/Leetcode-submissions/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/kirankarlapati/Leetcode-submissions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -251,6 +253,7 @@ Python For Beginners/python-hello-world/submission-0.py
 ## Simulation
 |  |
 | ------- |
+| [0682-baseball-game](https://github.com/kirankarlapati/Leetcode-submissions/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/kirankarlapati/Leetcode-submissions/tree/master/0735-asteroid-collision) |
 | [1929-concatenation-of-array](https://github.com/kirankarlapati/Leetcode-submissions/tree/master/1929-concatenation-of-array) |
 | [3498-reverse-degree-of-a-string](https://github.com/kirankarlapati/Leetcode-submissions/tree/master/3498-reverse-degree-of-a-string) |
