@@ -25,6 +25,6 @@ class Solution {
                 st.push(y/x);
             } else st.push(Integer.parseInt(t[i]));
         }
-        return st.peek();
+        return st.pop();
     }
 }
