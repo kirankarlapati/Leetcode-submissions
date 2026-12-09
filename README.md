@@ -243,6 +243,7 @@ Python For Beginners/python-hello-world/submission-0.py
 | [0032-longest-valid-parentheses](https://github.com/kirankarlapati/Leetcode-submissions/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/kirankarlapati/Leetcode-submissions/tree/master/0042-trapping-rain-water) |
 | [0143-reorder-list](https://github.com/kirankarlapati/Leetcode-submissions/tree/master/0143-reorder-list) |
+| [0155-min-stack](https://github.com/kirankarlapati/Leetcode-submissions/tree/master/0155-min-stack) |
 | [0678-valid-parenthesis-string](https://github.com/kirankarlapati/Leetcode-submissions/tree/master/0678-valid-parenthesis-string) |
 | [0682-baseball-game](https://github.com/kirankarlapati/Leetcode-submissions/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/kirankarlapati/Leetcode-submissions/tree/master/0735-asteroid-collision) |
@@ -286,6 +287,7 @@ Python For Beginners/python-hello-world/submission-0.py
 ## Design
 |  |
 | ------- |
+| [0155-min-stack](https://github.com/kirankarlapati/Leetcode-submissions/tree/master/0155-min-stack) |
 | [0304-range-sum-query-2d-immutable](https://github.com/kirankarlapati/Leetcode-submissions/tree/master/0304-range-sum-query-2d-immutable) |
 | [1845-seat-reservation-manager](https://github.com/kirankarlapati/Leetcode-submissions/tree/master/1845-seat-reservation-manager) |
 ## Prefix Sum
